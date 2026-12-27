@@ -43,18 +43,21 @@
       return `<g fill="none" stroke="${paint('foil')}" opacity="${opacity}">`+
         repeat(n,i=>`<path d="${curve(i/(n-1))}" stroke-width="${i%6===0 ? 1.9 : 1.15}"/>`)+'</g>';
     }
-    const top = ribbon(28,t=>`M${352+t*245} -40 C${642+t*73} ${53+t*218} ${700+t*195} ${202-t*326} 1060 ${-10+t*216}`,back?.33:.65);
-    const left = ribbon(32,t=>`M-22 ${32+t*495} C${160+t*85} ${118+t*360} ${305-t*58} ${346+t*177} ${124-t*158} 642`,back?.19:.75);
-    const base = ribbon(42,t=>`M-40 ${474+t*194} C${344+t*183} ${665-t*217} ${581+t*186} ${403+t*334} 1035 ${530-t*211}`,back?.44:.78);
+    const top = ribbon(28,t=>`M${352+t*245} -40 C${642+t*73} ${53+t*218} ${700+t*195} ${202-t*326} 1060 ${-10+t*216}`,back ? .32 : .59);
+    const left = ribbon(32,t=>`M-22 ${32+t*495} C${160+t*85} ${118+t*360} ${305-t*58} ${346+t*177} ${124-t*158} 642`,back ? .13 : .7);
+    const base = ribbon(42,t=>`M-40 ${474+t*194} C${344+t*183} ${665-t*217} ${581+t*186} ${403+t*334} 1035 ${530-t*211}`,back ? .3 : .67);
     const side = ribbon(21,t=>`M${688+t*207} 612 C${1052-t*75} ${386-t*47} ${783+t*111} ${154+t*134} 1060 ${122+t*131}`,.67);
     const profile = back
       ? relief(1010,264,26,[[3,1],[6,4,2],[4,7,4],[2,4,5,2],[0,2,3,2]],.5)
       : relief(944,256,26,[[5,4,2,2],[7,5,3,1],[3,6,3,2],[2,4,5,3,2],[0,2,3,2,1],[0,0,1,2]],.84)+
-        relief(184,481,20,[[1,2,4,2,1,0,1],[2,3,2,5,3,2,0,1],[1,1,2,3,2,1,1],[0,0,1,2,1]],.71);
+        relief(184,489,19,[[1,2,4,2,1,0,1],[2,3,2,5,3,2,0,1],[1,1,2,3,2,1,1],[0,0,1,2,1]],.71);
     svg.innerHTML=defs+`<rect width="1000" height="590" fill="${paint('pearl')}"/>
-      <path d="M790 0H1000V590H842L949 355Z" opacity=".23" fill="${paint('lattice')}"/>
-      <path d="M-4 472L200 369L432 591H0Z" opacity="${back?.06:.19}" fill="${paint('lattice')}"/>
-      ${top}${left}${base}${side}
+      <path d="M790 0H1000V590H842L949 355Z" opacity=".16" fill="${paint('lattice')}"/>
+      <path d="M-4 472L200 369L432 591H0Z" opacity="${back ? .06 : .19}" fill="${paint('lattice')}"/>
+      <g transform="translate(0 -44)">${top}</g>
+      ${left}
+      <g transform="translate(0 32)">${base}</g>
+      <g opacity="${back ? .45 : .85}">${side}</g>
       <g fill="${paint('foil')}">
         <rect x="22" y="50" width="5" height="490" rx="2"/>
         <rect x="31" y="50" width="1.5" height="490"/>
