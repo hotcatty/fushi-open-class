@@ -215,4 +215,12 @@ page('成绩公布前 · 6 节',()=>scheduleHead(0,6)+el(607,187,849,
  page(title,()=>scheduleHead(start,4)+el(607,185,850,'<div class="spread" style="margin-bottom:22px"><h2 style="font-size:28px;color:var(--blue)">'+title+'</h2><span class="dim">具体日期待定</span></div>'+
  courses.slice(start,start+4).map(([t],i)=>`<div class="line row" style="height:119px"><span class="num" style="width:79px">${pad(start+i+1)}</span>${lessonTime(j?'周日':'周六')}<div><b>${t}</b><p style="font-size:22px;color:#565e6b;margin-top:8px">${courseTags[i+start]}</p></div></div>`).join('')));
 });
+const alumniWorks=[
+ ['01','趣野吧',628],['02','方寸之地',615],['03','梅问几何',332],
+ ['04','产品设计',908],['05','Side B',258],['06','零碳小岛',853]
+];
+page('往届作品集',()=>head('往届作品集')+
+ el(80,230,1440,alumniWorks.map(([id,title,width])=>
+  `<img src="assets/alumni/${id}.jpg" alt="${title}" width="${width}" height="1350" draggable="false" style="width:auto;height:508px;box-shadow:0 0 0 1px #14254a0d,0 6px 18px #14254a0d">`
+ ).join(''),'spread alumni'));
 page('火猫学长 · 名片',()=>'<iframe title="火猫学长身份卡" tabindex="0" src="card/index.html" width="1600" height="900" style="position:absolute;inset:0;border:none"></iframe>', 'final',[],[]);
