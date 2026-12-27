@@ -2,8 +2,8 @@
 :root{--blue:#214df5;--sky:#dfe8f7;--ink:#101114;--paper:#fafbfc;--sun:#ffb000;--sans:"Helvetica Neue","MiSans","PingFang SC","Microsoft YaHei",sans-serif;--heavy:display,"MiSans","PingFang SC","Microsoft YaHei",sans-serif;--mono:"Google Sans Code","SFMono-Regular",Menlo,monospace}
 .slide{background:#fff}.slide:not(.cover,.final){--text:#454955}.slide.cover{background:radial-gradient(ellipse at 62% 18%,#f8fbff,transparent 72%),linear-gradient(135deg,#f2f6fc,#dae6fb)}
 .head.modern{height:92px;top:0;left:57px;right:57px;color:var(--ink);font-size:19px;font-weight:550;z-index:8}
-.head .brand{display:flex;gap:10px;align-items:center;font-size:23px;letter-spacing:-.035em;font-family:var(--heavy);font-weight:820}
-.brand img{height:37px;width:40px;object-fit:cover;object-position:50% 87%;border-radius:100%}
+.head .brand{display:flex;align-items:center;gap:14px}
+.head .brand img{width:205px;height:36px}
 .head nav{display:flex;align-items:center;gap:47px;position:absolute;left:50%;transform:translateX(-50%)}
 .head nav button{opacity:.63;letter-spacing:-.02em;position:relative;white-space:nowrap;padding:4px 0}.head nav button[aria-current],.head nav button:hover{opacity:1}
 .head nav button:after{content:"";position:absolute;bottom:1px;width:100%;background:currentColor;height:2px;transform:scaleX(0);transition:transform .24s}
@@ -37,7 +37,7 @@
 .slide :is(h1,h2,h3,b,strong){font-weight:530;letter-spacing:-.012em;line-height:1.35}
 .slide h1.headline{font-size:28px;line-height:1.4;top:146px;left:82px;font-weight:600;letter-spacing:0}
 .slide .line b{font-size:24px}.slide b.num{font-family:var(--num)}.slide .num{font-weight:510;font-family:var(--num);letter-spacing:0}
-.head.modern{font-size:17px;font-weight:470}.head .brand{font-size:21px;font-weight:600}.brand img{width:35px;height:33px}
+.head.modern{font-size:17px;font-weight:470}
 .slide .hero{top:294px;left:198px}.slide .hero h1{font-size:76px;line-height:1.24;font-weight:530;letter-spacing:-.035em}.pretitle,.date{font-size:22px;font-weight:400}.pretitle{margin-bottom:30px}.date{margin-top:40px}.slide #book{left:50%;width:426px;font-size:21px}.slide .ink b{font:800 2.89em/.95 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.058em}
 .slide .sign{font-size:22px;font-weight:520}.slide .tabbar button{font-size:24px;font-weight:490}.tabbar button .num{font-size:19px}.slide .bpr{font-size:22px;line-height:1.4}.slide .bpr>div{min-height:77px}.slide .bphead{font-weight:500}.bpr>div:first-child{font-weight:520}.slide .caps{font-size:19px;font-weight:500}
 .slide .paper{box-shadow:0 8px 30px #0d22330f,0 0 0 1px #e8e9eb}.slide .jump{font-size:17px}

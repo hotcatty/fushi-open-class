@@ -16,7 +16,10 @@ function markup(i,k){
  const p=pages[i],s=p.steps.length>1?'　'+(k+1)+' / '+p.steps.length:'';
  const body=p.body(k);
  const hdr=i===total-1?'':`<header class="head modern spread">
- <button class="brand" data-cmd="first" aria-label="返回封面"><img src="assets/cat.png" alt="">火猫学长</button>
+ <button class="brand" data-cmd="first" aria-label="研岸设计史论考研、有所设计研习社，返回封面">
+  <img src="assets/yanan.svg" alt="研岸设计史论考研">
+  <img src="assets/yousuo.svg" alt="有所设计研习社">
+ </button>
  <nav>${['解读作品集','怎么做作品集','如何面向未来','课程安排'].map((t,j)=>'<button data-page="'+[1,22,31,35][j]+'" '+(i>0&&j===p.chapter?'aria-current="true"':'')+'>'+t+'</button>').join('')}</nav>
  <div class="row toolbar"><button data-cmd="index" aria-label="打开目录" title="目录（O）"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h14"/></svg></button><button data-cmd="full" aria-label="全屏" title="全屏（F）"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg></button></div></header>
  <div class="folio still"><button data-cmd="index" aria-label="当前页，打开目录">${pad(i+1)} <span>/ ${total}</span></button><button data-cmd="prev" aria-label="上一步" ${i===0?'disabled':''}>${go(49,3)}</button><button data-cmd="next" aria-label="下一步">${go(49,3)}</button></div>

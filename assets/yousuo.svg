@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 44" width="250" height="44" fill="none" stroke="#101114">
+  <title>有所设计研习社</title>
+  <circle cx="15.5" cy="21" r="13" stroke-width="4.5"/>
+  <path d="M27 32.5 33.5 39" stroke-width="4.5"/>
+  <rect x="44.5" y="1" width="204.5" height="42" rx="11.5" stroke-width="2"/>
+  <g stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" transform="translate(66.375 13)">
+    <path d="M0 2h18M7 0Q5 6 0 10M3.5 18V6h11q1.5 0 1.5 1.5v9q0 1.5-1.5 1.5H13M3.5 10H16M3.5 14H16"/>
+    <path transform="translate(23.75 0)" d="M7 0H2Q0 0 0 2v16M0 5h5.5Q7 5 7 6.5v4Q7 12 5.5 12H0M18 0h-6q-2 0-2 2v16M10 6h8M16 6v12"/>
+    <path transform="translate(47.5 0)" d="M2 0v2.5M0 5.5h1.5q1.5 0 1.5 1.5v9.5Q3 18 4.5 18H6M7 6l1-4Q8.4 0 10 0h4q1.8 0 2 2l.3 2Q16.5 5.5 18 6M7 8.5h10C15.5 13 11 16.5 6 18M7.5 10 18 18"/>
+    <path transform="translate(71.25 0)" d="M2 0v2.5M0 5.5h1.5q1.5 0 1.5 1.5v9.5Q3 18 4.5 18H6M6 7h12M12 0v18"/>
+    <path transform="translate(95 0)" d="M0 .5h7M3 .5C3 4 1.8 7 0 10M2 6h3.2Q6.5 6 6.5 7.5v9Q6.5 18 5 18H3q-1.5 0-1.5-1.5V7.8M8 .5h10M10.5 .5v8Q10.5 14 8 18M16.5 .5V18M8 9h10"/>
+    <path transform="translate(118.75 0)" d="M0 1h15q2 0 2 2v13q0 2-2 2h-3M1 6.5h10.5M1 15q6-1.5 11-4"/>
+    <path transform="translate(142.5 0)" d="M0 0h6M0 4h7M1.5 4l-1 14M4.5 4v14M7.5 6.5V18M9 4h9M13.5 0v18M9 18h9"/>
+  </g>
+</svg>
