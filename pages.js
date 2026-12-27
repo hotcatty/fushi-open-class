@@ -180,7 +180,7 @@ chapter=2;
 page('设计为未来美好生活。',()=>
  el(743,236,752,'<img src="assets/sfd-yuanbai.jpg" width="752" height="423" alt="北京师范大学未来设计学院元白楼鸟瞰" draggable="false">')+
  display(143,405,570,'设计为未来美好生活。',51)+
- by(144,327,570,'未来设计学院',22,'blue'),'cobalt',[],['sfd-yuanbai.jpg']);
+ el(144,327,302,'<img src="assets/sfd-logo-blue.png" width="302" height="60" alt="北京师范大学未来设计学院标志" draggable="false">'),'cobalt',[],['sfd-yuanbai.jpg','sfd-logo-blue.png']);
 page('产品工程师与全栈设计',()=>head('设计与 AI')+
  display(160,316,1400,'懂产品，懂体验。',51)+
  el(163,470,1274,'<div class="row" style="gap:69px;justify-content:space-between;font-size:28px"><b>产品设计师</b><span class="accent">'+flowArrow(54,8)+'</span><b>产品工程师 / 全栈设计</b></div>','','padding-top:53px;border-top:1px solid #c5ccd9')+
